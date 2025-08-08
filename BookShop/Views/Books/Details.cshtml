@@ -1,0 +1,26 @@
+@model BookShop.Models.Book
+@{
+    ViewData["Title"] = "Book Details";
+}
+
+<h1>Book Details</h1>
+<hr />
+<div>
+    <dl class="row">
+        <dt class="col-sm-3">Book ID</dt>
+        <dd class="col-sm-9">@Model.BookId</dd>
+
+        <dt class="col-sm-3">Title</dt>
+        <dd class="col-sm-9">@Model.Title</dd>
+
+        <dt class="col-sm-3">Author</dt>
+        <dd class="col-sm-9">@Model.Author</dd>
+
+        <dt class="col-sm-3">Price</dt>
+        <dd class="col-sm-9">@Model.Price.ToString("C")</dd>
+    </dl>
+</div>
+<div>
+    <a class="btn btn-secondary" asp-action="Index">Back to List</a>
+    <a class="btn btn-warning ms-2" asp-action="Edit" asp-route-id="@Model.BookId">Edit</a>
+</div>
